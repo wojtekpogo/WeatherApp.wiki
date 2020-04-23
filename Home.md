@@ -36,6 +36,9 @@ City entered manually is stored in local storage
 
 
 # Location Page
+![image](https://user-images.githubusercontent.com/55446533/80124163-bd3a1180-8587-11ea-8b13-cc87de005685.png)
+### Displays coordinates and  weather information about the current location.
+Back button brings us back to Settings Page.
 
 
 
