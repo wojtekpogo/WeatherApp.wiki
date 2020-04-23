@@ -1,6 +1,16 @@
 Welcome to the WeatherApp wiki, this app has been created to provide basic information about the weather. 
 Below is an user guide on how app looks like and how it works.
+# Home Page
+<img width="947" alt="Untitled" src="https://user-images.githubusercontent.com/55446533/80122008-ddb49c80-8584-11ea-9f2f-3863d5df8d10.png">
 
-![front page](src/app/images/Untitled.png)
+### Home Page displays a basic information about the weather such as:
+* Current city/country
+* Weather icon which changes accordingly to the current weather
+* Temperature in Celsius
+* Feels like temperature
+* Humidity
+* Pressure
+* Local time
+
 
 
