@@ -12,5 +12,10 @@ Below is an user guide on how app looks like and how it works.
 * Pressure
 * Local time
 
+Below we can find a tab bar with other pages:
+![image](https://user-images.githubusercontent.com/55446533/80122614-af838c80-8585-11ea-8f9c-a9c31fce1854.png)
+# About Page
+
+
 
 
