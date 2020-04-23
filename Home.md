@@ -22,7 +22,18 @@ Below we can find a tab bar with other pages:
 * Description
 * Developer name
 * Link to the GitHub
+
+
 # Settings Page
+![image](https://user-images.githubusercontent.com/55446533/80123151-6849cb80-8586-11ea-9a9e-c0cd3cb49801.png)
+
+### Settings Page contains two options:
+* First one, where we can enter a city manually and after clicking a button it'll bring us back to home back with updated city name
+* Second one, where after clicking a button we'll be moved to the location page where the weather will be displayed based on our current GPS position
+
+#Location Page
+
+
 
 
 
