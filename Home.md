@@ -31,7 +31,11 @@ Below we can find a tab bar with other pages:
 * First one, where we can enter a city manually and after clicking a button it'll bring us back to home back with updated city name
 * Second one, where after clicking a button we'll be moved to the location page where the weather will be displayed based on our current GPS position
 
-#Location Page
+City entered manually is stored in local storage
+![image](https://user-images.githubusercontent.com/55446533/80123961-79dfa300-8587-11ea-8bf5-cb88f4e2ee47.png)
+
+
+# Location Page
 
 
 
