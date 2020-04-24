@@ -40,6 +40,13 @@ City entered manually is stored in local storage
 ### Displays coordinates and  weather information about the current location.
 Back button brings us back to Settings Page.
 
+## This App uses:
+* Ionic Storage
+* Geolocation plug-in
+* NavController
+* Services
+
+
 
 
 
